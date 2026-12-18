@@ -27,6 +27,7 @@ const CARS = [
 const T = {
   en: {
     'nav.collection':'Collection','nav.visit':'Visit',
+    'nav.unofficial':'Unofficial concept · not affiliated with the dealership',
     'hero.eyebrow':'The Pearl · Doha, Qatar',
     'hero.sub':'Cars of Luxury',
     'hero.lede':'Seventeen cars on the floor this week. Every one of them photographed at the showroom in Medina Centrale.',
@@ -35,7 +36,7 @@ const T = {
     'hero.scroll':'Scroll',
     'stat.cars':'Cars on the floor','stat.from':'Starting price','stat.years':'Model years',
     'col.eyebrow':'The collection','col.title':'Every car on the floor',
-    'col.lede':"Prices are the dealership's own published asking prices. The dollar figure under each one is approximate, converted at the riyal's pegged rate.",
+    'col.lede':"Reference listings taken from the dealership's public Instagram posts, not a verified inventory feed. The prices are theirs; the dollar figure under each one is approximate, at the riyal's pegged rate.",
     'col.count':'cars',
     'col.note':"Every listing links back to the dealership's own Instagram post. Nothing here is for sale through this page.",
     'col.filterBody':'Filter by body type','col.filterPrice':'Filter by price',
@@ -53,6 +54,7 @@ const T = {
   },
   ar: {
     'nav.collection':'المجموعة','nav.visit':'الزيارة',
+    'nav.unofficial':'تصميم غير رسمي · غير تابع للمعرض',
     'hero.eyebrow':'اللؤلؤة · الدوحة، قطر',
     'hero.sub':'سيارات الرفاهية',
     'hero.lede':'سبع عشرة سيارة في المعرض هذا الأسبوع، كلها مصوّرة أمام صالة العرض في مدينة سنترال.',
@@ -61,7 +63,7 @@ const T = {
     'hero.scroll':'مرّر',
     'stat.cars':'سيارة في المعرض','stat.from':'أقل سعر','stat.years':'سنوات الموديل',
     'col.eyebrow':'المجموعة','col.title':'كل سيارة في المعرض',
-    'col.lede':'الأسعار هي أسعار البيع المعلنة من المعرض نفسه. الرقم بالدولار تحت كل سعر تقديري، محسوب بسعر الصرف الثابت للريال.',
+    'col.lede':'إعلانات مرجعية مأخوذة من منشورات المعرض العامة على إنستقرام، وليست قائمة مخزون موثّقة. الأسعار أسعاره، والرقم بالدولار تحت كل سعر تقديري بسعر الصرف الثابت للريال.',
     'col.count':'سيارة',
     'col.note':'كل إعلان يرجع إلى منشور المعرض نفسه على إنستقرام. لا شيء هنا للبيع من خلال هذه الصفحة.',
     'col.filterBody':'تصفية حسب نوع الهيكل','col.filterPrice':'تصفية حسب السعر',

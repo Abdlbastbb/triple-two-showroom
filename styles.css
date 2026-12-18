@@ -118,7 +118,16 @@ p{margin:0}
   padding:2px 8px 3px;
   line-height:1;
 }
+.wordmark-lock{display:flex;flex-direction:column;gap:3px}
 .wordmark-text{color:var(--text);opacity:.9}
+.wordmark-note{
+  font-size:.5rem;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:rgba(243,241,237,.42);
+  font-weight:400;
+  white-space:nowrap;
+}
 
 .nav{display:flex;gap:30px;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
 .nav a{transition:color .25s;text-shadow:0 1px 14px rgba(0,0,0,.75)}
