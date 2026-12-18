@@ -702,13 +702,24 @@ html[lang="ar"] .eyebrow::before{order:2}
   .hero-media img{transform:none}
 }
 
+/* ---------- RTL corrections ---------- */
+
+html[dir="rtl"] .topbar{background:linear-gradient(to bottom,rgba(7,8,11,.82),rgba(7,8,11,.25) 60%,rgba(7,8,11,0))}
+html[dir="rtl"] .hero-media::after{
+  background:
+    linear-gradient(270deg,rgba(7,8,11,.94) 0%,rgba(7,8,11,.38) 12%,rgba(7,8,11,0) 40%),
+    linear-gradient(0deg,rgba(7,8,11,.82) 0%,rgba(7,8,11,0) 30%);
+}
+html[dir="rtl"] .hero-scroll{display:none}
+html[dir="rtl"] .nav a{color:rgba(243,241,237,.8)}
+
 </style>
 </head>
 <body>
 
 <header class="topbar" id="topbar">
   <a class="wordmark" href="#top" aria-label="Triple Two, back to top">
-    <span class="wordmark-mark">222</span>
+    <span class="wordmark-mark">TT</span>
     <span class="wordmark-text">Triple&nbsp;Two</span>
   </a>
   <nav class="nav" aria-label="Sections">
@@ -942,7 +953,7 @@ function cardHTML(car, i){
   const alt = car.name + ' — ' + car.year + ', ' + nf.format(car.km) + ' km, photographed at the Triple Two showroom, Medina Centrale, Doha.';
   const feature = car.feature ? ' card--feature' : '';
   const img = IMG[car.code];
-  const picture = `<img src="${car.feature ? img.w1200 : img.c800}" alt="${alt}" ${car.feature ? 'width="1200" height="825"' : 'width="800" height="1000"'} loading="lazy" decoding="async">`;
+  const picture = `<img src="${car.feature ? img.w1200 : img.c800}" alt="${alt}" ${car.feature ? 'width="1200" height="825"' : 'width="800" height="1000"'} decoding="async">`;
   return `
   <article class="card${feature} reveal" style="--i:${i % 8}">
     <a class="card-link" href="https://www.instagram.com/p/${car.code}/" target="_blank" rel="noopener">
