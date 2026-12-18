@@ -118,6 +118,7 @@ p{margin:0}
   padding:2px 8px 3px;
   line-height:1;
 }
+.wordmark-logo{width:56px;height:56px;display:block;flex:none}
 .wordmark-lock{display:flex;flex-direction:column;gap:3px}
 .wordmark-text{color:var(--text);opacity:.9}
 .wordmark-note{
@@ -545,6 +546,8 @@ html[lang="ar"] .cur{margin-inline-end:0;margin-inline-start:.4em;letter-spacing
   padding-top:20px;
   border-top:1px solid var(--line);
 }
+.contact-col{display:flex;flex-direction:column;gap:22px}
+.visit-logo{width:120px;height:120px;display:block;opacity:.97}
 .contact{margin:0;display:flex;flex-direction:column}
 .contact-row{
   display:grid;
@@ -656,6 +659,8 @@ html[lang="ar"] .eyebrow::before{order:2}
 @media (max-width:900px){
   .topbar{background:rgba(7,8,11,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom-color:var(--line)}
   .wordmark-note{color:rgba(243,241,237,.66);font-size:.52rem;white-space:normal;line-height:1.3;max-width:min(60vw,230px)}
+  .wordmark-logo{width:46px;height:46px}
+  .visit-logo{width:96px;height:96px}
   .hero{grid-template-columns:1fr;grid-template-rows:minmax(260px,52svh) auto;min-height:0}
   .hero-media{order:-1}
   .hero-media img{object-position:52% 44%}
